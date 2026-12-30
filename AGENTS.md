@@ -8,7 +8,7 @@ three.ws 3D Studio is an MCP app that makes 3D models and the files teams need f
 posters, game-ready LODs, rigged characters, printable STL and 3MF). This repository is the **plugin package**:
 the MCP server entry, four agent skills, three Grok Bot templates, listing text, the demo and two test scripts.
 
-The server is not here. It lives in [nirholas/three.ws](https://github.com/nirholas/three.ws)
+The server is not here. It lives in [threews/three.ws](https://github.com/threews/three.ws)
 (`api/mcp-studio/teams.js`, `api/_mcp-studio/teams/`) and is deployed at `https://three.ws/api/mcp-studio/teams`.
 Changes to tool behavior, limits or the content policy belong there; this repo only describes them.
 

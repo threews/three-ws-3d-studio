@@ -75,7 +75,7 @@ const scenes = [
 	{ id: '05', secs: 6, feed: [m.ttDone, m.posters, m.postersDone], shot: '03-posters' },
 	{ id: '06', secs: 10, feed: [m.postersDone, m.game, m.gameDone], shot: '04-game-ready-rigged' },
 	{ id: '07', secs: 6, feed: [m.gameDone, m.print, m.printDone], shot: '05-printable' },
-	{ id: '99-end', secs: 4, html: title(`<h2>three.ws 3D Studio</h2><p>MCP server: three.ws/api/mcp-studio/teams</p><p>Plugin, skills and bot templates: github.com/nirholas/three-ws-3d-studio</p><p style="font-size:15px;color:#8a8b8e">Free with a three.ws sign-in. Daily allowance per workspace. Photos deleted after use.</p>`) },
+	{ id: '99-end', secs: 4, html: title(`<h2>three.ws 3D Studio</h2><p>MCP server: three.ws/api/mcp-studio/teams</p><p>Plugin, skills and bot templates: github.com/threews/three-ws-3d-studio</p><p style="font-size:15px;color:#8a8b8e">Free with a three.ws sign-in. Daily allowance per workspace. Photos deleted after use.</p>`) },
 ];
 
 const SCALE = 1.5;

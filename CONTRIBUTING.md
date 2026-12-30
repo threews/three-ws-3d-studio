@@ -5,7 +5,7 @@ Thanks for helping improve three.ws 3D Studio.
 ## What lives where
 
 This repository holds the plugin manifests, the skills, the Grok Bot templates, the listings, the demo and the test
-scripts. The MCP server itself is in [nirholas/three.ws](https://github.com/nirholas/three.ws). A change to what a
+scripts. The MCP server itself is in [threews/three.ws](https://github.com/threews/three.ws). A change to what a
 tool does, the limits or the content policy is a change there; open an issue here if you aren't sure.
 
 ## Getting set up

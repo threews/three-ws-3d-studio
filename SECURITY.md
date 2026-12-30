@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please don't report security problems in public issues. Report them privately through GitHub's
-[private vulnerability reporting](https://github.com/nirholas/three-ws-3d-studio/security/advisories/new).
+[private vulnerability reporting](https://github.com/threews/three-ws-3d-studio/security/advisories/new).
 Include the steps to reproduce the problem and its impact.
 
 ## Scope
@@ -17,7 +17,7 @@ This repository is the plugin package for the three.ws 3D Studio MCP server. Pro
   transcripts or logs
 - `scripts/directory-check.mjs` importing code from anywhere other than the pinned cursor/community-plugins commit
 
-The server code lives in [nirholas/three.ws](https://github.com/nirholas/three.ws). Problems in the hosted
+The server code lives in [threews/three.ws](https://github.com/threews/three.ws). Problems in the hosted
 studio, such as one workspace reaching another's models or photos, OAuth scope or audience bypasses, SSRF through
 model or photo URLs, bypassing the daily allowances, or getting around the content policy, can also be reported
 here. Say that the report is about the server.

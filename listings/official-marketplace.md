@@ -15,7 +15,7 @@
 | First name, Last name, Work email | the owner's own |
 | Organization | three.ws |
 | Organization handle (lowercase, no spaces) | `three-ws` |
-| MCP server URL or public GitHub repository | `https://github.com/nirholas/three-ws-3d-studio` (once public; carries the server and four skills). Before that: `https://three.ws/api/mcp-studio/teams?auth=oauth` |
+| MCP server URL or public GitHub repository | `https://github.com/threews/three-ws-3d-studio` (once public; carries the server and four skills). Before that: `https://three.ws/api/mcp-studio/teams?auth=oauth` |
 | Logo URL (square, background plate) | `https://three.ws/brand/three-ws-app-icon-1024.png` |
 | Website | `https://three.ws/docs/grok-bot-3d-studio` |
 | What it does (600) | block A |
@@ -43,7 +43,7 @@ Add a custom connector: Remote HTTPS, https://three.ws/api/mcp-studio/teams?auth
 >
 > Measured on three.ws production on 2026-12-18 (5 runs per lane): game-ready optimization median 0.3 s (p90 4.9 s), a printable watertight STL median 10.8 s (p90 11.0 s), a poster render median 1.0 s (p90 1.3 s), AR and upload links 0.1 s. Text-to-3D and photo-to-3D were degraded that day (the free image step was saturated); we will send this after they are back and re-measured. Every tool is covered by automated tests, including a 20-workspace load test and an end-to-end run with the MCP TypeScript SDK client. Sign-in is OAuth 2.1 with dynamic client registration; the signed-in account is the team's workspace, with a free daily allowance; photos are deleted after the model is made.
 >
-> Three ready bot templates go with it: 3D Studio (any team), Product 3D and AR (e-commerce and marketing) and Game Asset Artist (game teams). We would love it considered for the official marketplace. Docs: https://three.ws/docs/grok-bot-3d-studio. Repo: https://github.com/nirholas/three-ws-3d-studio.
+> Three ready bot templates go with it: 3D Studio (any team), Product 3D and AR (e-commerce and marketing) and Game Asset Artist (game teams). We would love it considered for the official marketplace. Docs: https://three.ws/docs/grok-bot-3d-studio. Repo: https://github.com/threews/three-ws-3d-studio.
 >
 > [owner's name], three.ws
 

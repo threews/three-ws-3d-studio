@@ -97,7 +97,7 @@
     "ok": true,
     "name": "three.ws 3D Studio",
     "description": "3D production for teams: turn text, product photos or a sketch into a 3D model, then edit it in plain words, restyle it, make game-ready LODs, rig and animate characters, export a printable STL, and get posters, turntable videos and AR links back in the chat.",
-    "logo": "https://raw.githubusercontent.com/nirholas/three-ws-3d-studio/HEAD/assets/logo.png",
+    "logo": "https://raw.githubusercontent.com/threews/three-ws-3d-studio/HEAD/assets/logo.png",
     "components": [
       {
         "type": "mcp_server",

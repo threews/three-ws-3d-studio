@@ -4,7 +4,7 @@
 
 **What is simulated:** the chat. Grok Bot was not available to record in, so the Slack-style thread is a static page (`build/thread.mjs`) and the page says so on every frame ("Simulated thread: chat mocked, files are real studio output"). A recording made inside Grok Bot will replace it.
 
-**What is real:** every file shown is output of the three.ws 3D Studio code in nirholas/three.ws, run on this machine on 2026-12-19:
+**What is real:** every file shown is output of the three.ws 3D Studio code in threews/three.ws, run on this machine on 2026-12-19:
 
 | In the video | Made by | Notes |
 |---|---|---|

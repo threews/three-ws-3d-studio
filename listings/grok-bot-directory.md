@@ -8,7 +8,7 @@ Submit at https://grok-bot.directory (sign in with X, GitHub or Google). Listing
 
 The form (https://grok-bot.directory/submit?kind=app) has one field, "GitHub repository or MCP server URL", and works out which one was pasted. Use the repo: it is public, and it carries the four skills next to the server.
 
-**Option A, repository (preferred):** paste `https://github.com/nirholas/three-ws-3d-studio`. The directory reads `.cursor-plugin/plugin.json`, `.mcp.json` and `skills/*/SKILL.md` and fills in the name, description, logo and parts; there are no other fields. Checked with the directory's own `parseGitHubPlugin` on 2026-12-19: usable, 1 MCP server and 4 skills, "Add to Grok Bot" message 759 of 1,000 characters (`listings/directory-check.json`).
+**Option A, repository (preferred):** paste `https://github.com/threews/three-ws-3d-studio`. The directory reads `.cursor-plugin/plugin.json`, `.mcp.json` and `skills/*/SKILL.md` and fills in the name, description, logo and parts; there are no other fields. Checked with the directory's own `parseGitHubPlugin` on 2026-12-19: usable, 1 MCP server and 4 skills, "Add to Grok Bot" message 759 of 1,000 characters (`listings/directory-check.json`).
 
 **Option B, remote server:** paste the server URL; four more fields appear.
 

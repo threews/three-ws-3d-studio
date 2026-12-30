@@ -25,7 +25,7 @@ Fields of the form (all seven, as the page renders them on 2026-12-19; none has 
 | Contact email | the owner's own |
 | Logotype URL (required; 1:1 SVG or PNG with background plate) | `https://three.ws/brand/three-ws-app-icon-512.png` |
 | Description | the block below (259 characters, the manifest `description`) |
-| GitHub repository | `https://github.com/nirholas/three-ws-3d-studio` |
+| GitHub repository | `https://github.com/threews/three-ws-3d-studio` |
 | Website URL | `https://three.ws/docs/grok-bot-3d-studio` |
 
 ```text

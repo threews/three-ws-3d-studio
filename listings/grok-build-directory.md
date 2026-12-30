@@ -8,7 +8,7 @@ The form auto-detects from a GitHub URL, then shows Logo, Name and Description t
 
 | Field | Value |
 |---|---|
-| GitHub URL | `https://github.com/nirholas/three-ws-3d-studio` |
+| GitHub URL | `https://github.com/threews/three-ws-3d-studio` |
 | Logo | auto-detected: `assets/logo.png` (512x512) |
 | Name | three.ws 3D Studio (auto-detected from `.cursor-plugin/plugin.json`) |
 | Description | auto-detected (259 characters); or the one-line version below (179 characters) |
@@ -27,7 +27,7 @@ xAI's Grok Build plugin catalog takes a pull request adding one entry to `.grok-
 ```json
 {
   "name": "three-ws-3d-studio",
-  "source": { "source": "url", "url": "https://github.com/nirholas/three-ws-3d-studio.git", "sha": "<40-char commit of main>" },
+  "source": { "source": "url", "url": "https://github.com/threews/three-ws-3d-studio.git", "sha": "<40-char commit of main>" },
   "description": "3D production from your agent: text, photos or a sketch to a 3D model, plus edits, AR links, turntables, posters, game-ready LODs, rigging and printable STL.",
   "category": "media",
   "homepage": "https://three.ws/docs/grok-bot-3d-studio",

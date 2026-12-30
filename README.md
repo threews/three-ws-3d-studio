@@ -186,7 +186,7 @@ check, ready to paste into Grok Bot.
 | `scripts/live-bot-run.mjs`, `tests/live-bots/` | runs each bot's 15 conversation starters through Grok with the live studio as its tools; transcripts and results |
 | `docs/BUILD-NOTES.md` | build notes: decisions, measurements, tests, directory checks, reviews, live results |
 
-The server itself lives in [three.ws](https://github.com/nirholas/three.ws) (`api/mcp-studio/teams.js`,
+The server itself lives in [three.ws](https://github.com/threews/three.ws) (`api/mcp-studio/teams.js`,
 `api/_mcp-studio/teams/`); its reference is https://three.ws/docs/grok-bot-3d-studio.
 
 ## Limits and privacy
@@ -336,7 +336,7 @@ No. The studio refuses real people's likenesses, real weapons and weapon parts, 
 No. It is a community app by three.ws and is not made or endorsed by xAI or Cursor.
 
 **Where is the server code?**
-In [nirholas/three.ws](https://github.com/nirholas/three.ws): `api/mcp-studio/teams.js` and
+In [threews/three.ws](https://github.com/threews/three.ws): `api/mcp-studio/teams.js` and
 `api/_mcp-studio/teams/`. This repository is the plugin, skills, templates and tests.
 
 ## Contributing

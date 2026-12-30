@@ -2,7 +2,7 @@
 
 How this app was built and checked. There are two parts:
 
-- the MCP server in [nirholas/three.ws](https://github.com/nirholas/three.ws), served at `https://three.ws/api/mcp-studio/teams` (code: `api/mcp-studio/teams.js`, `api/_mcp-studio/teams/`; reference: https://three.ws/docs/grok-bot-3d-studio);
+- the MCP server in [threews/three.ws](https://github.com/threews/three.ws), served at `https://three.ws/api/mcp-studio/teams` (code: `api/mcp-studio/teams.js`, `api/_mcp-studio/teams/`; reference: https://three.ws/docs/grok-bot-3d-studio);
 - this repository: the plugin package, skills, three bot templates, listing text, the demo, the security review and the live test harness.
 
 ## Where the server code is
